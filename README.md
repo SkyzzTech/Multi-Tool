@@ -54,7 +54,7 @@ The developer is **not responsible** for any misuse or damage caused by this too
 ### 1. Clone the repository
 
 ```
-git clone https://github.com/github.com/SkyzzTech/Multi-Tool.git
+git clone [https://github.com/github.com/SkyzzTech/Multi-Tool.git](https://github.com/SkyzzTech/Multi-Tool.git)
 ```
 
 ### 2. Go to the repertory
