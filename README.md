@@ -53,11 +53,29 @@ The developer is **not responsible** for any misuse or damage caused by this too
 
 ### 1. Clone the repository
 
-```bash
+```
 git clone https://github.com/yourusername/fsocietytool.git
-cd fsocietytool
-pip install requests phonenumbers pystyle instaloader
-sudo apt install nmap or pkg install
-python main.py
+```
 
+### 2. Go to the repertory
+```
+cd fsocietytool
+```
+### 3. Install dependencies
+```
+pip install requests phonenumbers pystyle instaloader
+```
+### 4. Download Nmap
+For linux:
+```
+sudo apt install nmap
+```
+For Termux:
+```
+pkg install nmap
+```
+### 5. Run
+```
+python main.py
+```
 
